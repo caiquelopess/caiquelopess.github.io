@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caique Lopes — Portfólio</title>
+<meta name="description" content="Caique Lopes: Analista de Suporte e desenvolvedor Python e JavaScript em Salvador-BA. Projetos, competências e contato.">
+<meta property="og:title" content="Caique Lopes — Portfólio">
+<meta property="og:description" content="Analista de Suporte · Python · JavaScript · Salvador-BA">
+<meta property="og:image" content="https://caiquelopess.github.io/img/texto-padrao.jpg">
+<meta name="theme-color" content="#09080b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fundo:#09080b;--fundo2:#121016;--texto:#f3eee9;--suave:#a79e98;--borda:rgba(255,255,255,.09);--carmesim:#c8102e;--fogo:#ff4d1c;--brasa:#ff9a1f;--vidro:rgba(255,255,255,.035)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;color-scheme:dark}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:var(--brasa);text-decoration:none}a:hover{color:#ffc06b}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.titulo{font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:.02em;line-height:.95;text-transform:uppercase}
+
+/* menu: vidro escuro, como o topo do Texto Padrão */
+nav{position:sticky;top:0;z-index:20;background:rgba(9,8,11,.62);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border-bottom:1px solid var(--borda)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.marca{display:flex;align-items:center;gap:10px;color:var(--texto);font-weight:700;letter-spacing:.02em}
+.marca i{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--carmesim),var(--fogo));display:grid;place-items:center;font-style:normal;font-family:"Bebas Neue",Impact,sans-serif;font-size:18px;color:#fff;box-shadow:0 0 18px rgba(255,77,28,.45)}
+nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}nav ul a{color:var(--suave);font-size:14px;font-weight:500}nav ul a:hover{color:var(--texto)}
+
+/* abertura: lua vermelha com aura de fogo e brasas */
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.lua{position:absolute;z-index:-2;right:max(4%,calc(50% - 560px));top:50%;width:min(46vw,460px);aspect-ratio:1;transform:translateY(-50%);border-radius:50%;background:radial-gradient(circle at 42% 40%,#ff5a3c 0%,#c8102e 46%,#5c0612 78%,#2a030a 100%);box-shadow:0 0 60px 10px rgba(200,16,46,.55),0 0 160px 40px rgba(255,77,28,.28)}
+.aura{position:absolute;z-index:-3;right:max(0%,calc(50% - 620px));top:50%;width:min(62vw,640px);aspect-ratio:1;transform:translateY(-50%);border-radius:50%;background:conic-gradient(from 0deg,rgba(255,77,28,0),rgba(255,77,28,.55),rgba(200,16,46,.15),rgba(255,154,31,.5),rgba(255,77,28,0),rgba(200,16,46,.45),rgba(255,77,28,0));filter:blur(38px);animation:girar 18s linear infinite}
+@keyframes girar{to{transform:translateY(-50%) rotate(360deg)}}
+.fumaca{position:absolute;inset:auto 0 0 0;height:45%;z-index:-1;background:linear-gradient(to top,var(--fundo) 10%,transparent)}
+.brasas{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.brasas span{position:absolute;bottom:-12px;width:var(--t,4px);height:var(--t,4px);border-radius:50%;background:radial-gradient(circle,#ffd08a,var(--fogo) 60%,transparent 70%);box-shadow:0 0 8px 2px rgba(255,120,40,.7);left:var(--x);opacity:0;animation:subir var(--d,9s) linear infinite;animation-delay:var(--a,0s)}
+@keyframes subir{0%{transform:translate(0,0);opacity:0}10%{opacity:1}80%{opacity:.8}100%{transform:translate(var(--v,30px),-92vh);opacity:0}}
+.hero .wrap{width:100%}
+.hero .olho{font-size:14px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--brasa);margin:0 0 14px}
+.hero h1{font-size:clamp(72px,13vw,150px);margin:0;color:#fff;text-shadow:0 0 30px rgba(200,16,46,.35)}
+.hero h1 em{font-style:normal;background:linear-gradient(180deg,#ffb15c 0%,var(--fogo) 45%,var(--carmesim) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 22px rgba(255,77,28,.45))}
+.hero p{max-width:520px;color:var(--suave);font-size:19px;margin:18px 0 30px}
+.acoes{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:600;font-size:15px;color:var(--texto);background:var(--vidro);border:1px solid var(--borda);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:border-color .2s,box-shadow .2s,transform .2s}
+.btn:hover{color:#fff;border-color:rgba(255,77,28,.6);box-shadow:0 0 22px rgba(255,77,28,.25);transform:translateY(-1px)}
+.btn-fogo{background:linear-gradient(135deg,var(--carmesim),var(--fogo));border-color:transparent;color:#fff;box-shadow:0 6px 24px rgba(200,16,46,.4)}
+.btn-fogo:hover{box-shadow:0 8px 32px rgba(255,77,28,.55)}
+
+/* seções e cartões (base do Texto Padrão, em tema escuro) */
+section{padding:84px 0}
+.rotulo{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--fogo);margin:0 0 8px}
+.secao-titulo{font-size:clamp(46px,7vw,72px);margin:0 0 34px;color:#fff}
+.cartao{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--borda);border-radius:20px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:border-color .25s,box-shadow .25s,transform .25s}
+.cartao:hover{border-color:rgba(255,77,28,.38);box-shadow:0 0 0 1px rgba(255,77,28,.12),0 18px 50px rgba(200,16,46,.16)}
+.projeto{display:grid;grid-template-columns:1.15fr 1fr;gap:30px;align-items:center;padding:26px;margin-bottom:22px}
+.projeto.inverte{grid-template-columns:1fr 1.15fr}.projeto.inverte .midia{order:2}
+.midia{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--borda)}
+.midia img{display:block;width:100%;height:auto}
+.midia::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(9,8,11,.55));pointer-events:none}
+.projeto h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:44px;letter-spacing:.02em;line-height:1;margin:0 0 6px;color:#fff}
+.meta{color:var(--suave);font-size:14px;margin:0 0 14px}
+.projeto ul{margin:0 0 16px;padding-left:18px}.projeto li{margin:5px 0;color:#d9d2cc}
+li::marker{color:var(--fogo)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-size:12.5px;font-weight:500;padding:3px 10px;border-radius:999px;color:#ffc9a3;background:rgba(255,77,28,.08);border:1px solid rgba(255,77,28,.22)}
+.simples{padding:28px}
+.simples h3{font-size:22px;margin:0 0 4px;color:#fff}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.grade .cartao{padding:22px}
+.grade h3{font-size:16px;margin:0 0 8px;color:#fff;display:flex;align-items:center;gap:8px}
+.grade h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--fogo);box-shadow:0 0 10px var(--fogo)}
+.grade p{margin:0;color:var(--suave);font-size:15px}
+.experiencia ul{margin:0;padding-left:18px}.experiencia li{margin:6px 0;color:#d9d2cc}
+.contato{text-align:center;position:relative;overflow:hidden}
+.contato::before{content:"";position:absolute;left:50%;bottom:-260px;width:620px;height:420px;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(200,16,46,.35),transparent 70%);filter:blur(20px);z-index:-1}
+.contato .email{display:inline-block;font-family:"Bebas Neue",Impact,sans-serif;font-size:clamp(30px,5vw,48px);letter-spacing:.03em;color:#fff;margin:0 0 22px;border-bottom:2px solid var(--fogo);line-height:1.1}
+.contato .email:hover{color:var(--brasa)}
+footer{border-top:1px solid var(--borda);padding:24px 0 36px;color:var(--suave);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media (max-width:820px){.projeto,.projeto.inverte{grid-template-columns:1fr}.projeto.inverte .midia{order:0}.lua{right:-18%;width:78vw;opacity:.55}.aura{right:-30%;width:110vw;opacity:.6}nav ul li:nth-child(n+3){display:none}.hero{min-height:auto;padding:96px 0 72px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.aura,.brasas span{animation:none}.brasas{display:none}.btn,.cartao{transition:none}}
+
+/* detalhamento de cada projeto */
+[id]{scroll-margin-top:80px}
+.projeto{grid-template-areas:"a b" "c c"}.projeto>.midia{grid-area:a}.projeto>div:not(.midia){grid-area:b}.projeto>.detalhe{grid-area:c}
+.projeto.inverte{grid-template-areas:"b a" "c c"}
+.detalhe{border-top:1px solid var(--borda);padding-top:14px;margin-top:4px}
+.simples .detalhe{margin-top:16px}
+.detalhe summary{cursor:pointer;list-style:none;font-weight:600;color:var(--brasa);display:inline-flex;align-items:center;gap:8px}
+.detalhe summary::-webkit-details-marker{display:none}
+.detalhe summary::before{content:"+";display:grid;place-items:center;width:22px;height:22px;border-radius:7px;border:1px solid rgba(255,77,28,.45);color:var(--fogo);font-weight:700;transition:transform .2s}
+.detalhe[open] summary::before{content:"−"}
+.detalhe-grade{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:16px}
+.detalhe h4{margin:0 0 8px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--fogo)}
+.detalhe ul{margin:0;padding-left:18px}.detalhe li{margin:6px 0;color:#d9d2cc;font-size:15px}
+/* ilustração fictícia do painel */
+.painel-mock{background:linear-gradient(160deg,#17131b,#0e0c11);padding:16px;display:flex;flex-direction:column;gap:14px;min-height:280px}
+.pm-topo{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--suave)}.pm-topo span{width:9px;height:9px;border-radius:50%;background:#3a3340}.pm-topo span:first-child{background:var(--carmesim)}.pm-topo b{margin-left:8px;font-weight:600;color:#e9e2dc}
+.pm-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.pm-kpis div{background:rgba(255,255,255,.04);border:1px solid var(--borda);border-radius:12px;padding:10px}
+.pm-kpis small{display:block;font-size:11px;color:var(--suave)}.pm-kpis b{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:30px;letter-spacing:.02em;color:#fff}
+.pm-alerta{border-color:rgba(255,77,28,.55)!important;box-shadow:0 0 18px rgba(255,77,28,.25)}.pm-alerta b{color:var(--brasa)!important}
+.pm-barras{display:flex;align-items:flex-end;gap:8px;height:90px;padding:0 4px}.pm-barras i{flex:1;height:var(--h);border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,var(--fogo),var(--carmesim));opacity:.85}
+.pm-escala{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--suave)}.pm-escala i{flex:1;height:10px;border-radius:4px;background:rgba(255,154,31,.35)}.pm-escala i.o{background:rgba(255,255,255,.08)}
+.pm-nota{margin:0;font-size:11px;color:#6f6670;text-align:right}
+/* partículas de cada projeto (canvas atrás de tudo) */
+#particulas{position:fixed;inset:0;width:100%;height:100%;z-index:-5;pointer-events:none}
+@media (max-width:820px){.projeto,.projeto.inverte{grid-template-areas:"a" "b" "c"}.detalhe-grade{grid-template-columns:1fr}}
+.efeitos-btn{font:inherit;font-size:13px;font-weight:600;color:var(--brasa);background:rgba(255,77,28,.08);border:1px solid rgba(255,77,28,.35);border-radius:999px;padding:4px 12px;cursor:pointer}
+.efeitos-btn[aria-pressed="true"]{color:#fff;background:linear-gradient(135deg,var(--carmesim),var(--fogo));border-color:transparent}
+@media (prefers-reduced-motion:reduce){html:not(.efeitos) #particulas{display:none}html.efeitos .aura{animation:girar 18s linear infinite}html.efeitos .brasas{display:block}html.efeitos .brasas span{animation:subir var(--d,9s) linear infinite;animation-delay:var(--a,0s)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="marca" href="#"><i>CL</i>Caique Lopes</a><ul><li><a href="#projetos">Projetos</a></li><li><a href="#experiencia">Experiência</a></li><li><a href="#competencias">Competências</a></li><li><a href="#contato">Contato</a></li><li><button type="button" id="btn_efeitos" class="efeitos-btn" aria-pressed="false" hidden>✦ Efeitos</button></li></ul></div></nav>
+
+<header class="hero">
+  <div class="aura" aria-hidden="true"></div>
+  <div class="lua" aria-hidden="true"></div>
+  <div class="brasas" aria-hidden="true">
+    <span style="--x:8%;--d:11s;--a:0s;--t:4px;--v:20px"></span><span style="--x:16%;--d:9s;--a:2s;--t:3px;--v:-30px"></span><span style="--x:24%;--d:13s;--a:5s;--t:5px;--v:40px"></span><span style="--x:33%;--d:10s;--a:1s;--t:3px;--v:-10px"></span><span style="--x:41%;--d:12s;--a:6s;--t:4px;--v:25px"></span><span style="--x:52%;--d:9s;--a:3s;--t:3px;--v:-35px"></span><span style="--x:60%;--d:14s;--a:0.5s;--t:6px;--v:30px"></span><span style="--x:67%;--d:10s;--a:4s;--t:4px;--v:-20px"></span><span style="--x:74%;--d:12s;--a:7s;--t:3px;--v:15px"></span><span style="--x:81%;--d:11s;--a:2.5s;--t:5px;--v:-40px"></span><span style="--x:88%;--d:9.5s;--a:5.5s;--t:4px;--v:20px"></span><span style="--x:94%;--d:13s;--a:1.5s;--t:3px;--v:-15px"></span>
+  </div>
+  <div class="fumaca" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="olho">Analista de Suporte · Python · JavaScript</p>
+    <h1 class="titulo">Caique<br><em>Lopes</em></h1>
+    <p>Resolvo problemas no atendimento e transformo a rotina em ferramentas que funcionam no dia a dia.</p>
+    <div class="acoes">
+      <a class="btn btn-fogo" href="#projetos">Ver projetos</a>
+      <a class="btn" href="https://www.linkedin.com/in/caiquelopess/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/caiquelopess" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="projetos" style="padding-top:40px">
+  <div class="wrap">
+    <p class="rotulo">Projetos</p>
+    <h2 class="titulo secao-titulo">O que eu construí</h2>
+
+    <article class="cartao projeto" id="texto-padrao" data-particula="docs">
+      <div class="midia"><img src="img/texto-padrao.jpg" alt="Tela principal do Texto Padrão" loading="lazy" width="960" height="600"></div>
+      <div>
+        <h3>Texto Padrão</h3>
+        <p class="meta">Ferramenta web de atendimento · 2026 até hoje</p>
+        <ul>
+          <li>Substituiu os PDFs de textos padrão por busca por serviço e atualização única: todos usam a versão correta, automaticamente.</li>
+          <li>Em uso em 3 lojas de Salvador, com expansão em andamento.</li>
+          <li>Login seguro, perfis de permissão, auditoria, backups e testes automatizados.</li>
+        </ul>
+        <div class="tags"><span>JavaScript</span><span>Cloudflare</span><span>SQL</span><span>Playwright</span><span>GitHub Actions</span></div>
+      </div>
+      <details class="detalhe"><summary>Como foi construído e o valor que agrega</summary><div class="detalhe-grade"><div><h4>Construção</h4><ul><li>Levantei o problema no balcão: textos em PDF, cada atendente atualizando à mão e sem garantia de versão.</li><li>Interface em JavaScript puro, com as regras de negócio isoladas em módulos testáveis e build com esbuild.</li><li>Servidor sem máquina própria (Cloudflare Pages Functions), com usuários no KV e modelos e versões no banco D1.</li><li>Segurança: senhas com PBKDF2, sessão em cookie protegido, bloqueio após tentativas erradas, CSP e permissões no servidor.</li><li>Qualidade: 13 suítes de testes unitários, 24 testes de ponta a ponta (Playwright) e verificação automática em cada mudança.</li><li>Desenvolvido com apoio de IA: eu defini a solução, revisei, testei na rotina real e coloquei no ar.</li></ul></div><div><h4>Valor para a área</h4><ul><li>Conformidade: quando um texto muda, todos passam a usar a versão correta, sem depender de cada pessoa.</li><li>Agilidade no atendimento: busca imediata por serviço e texto pronto para copiar.</li><li>Menos erro de preenchimento: campos guiados e validação antes de gerar.</li><li>Privacidade: documentos de clientes são ajustados no próprio computador, sem upload para sites de terceiros.</li><li>Gestão: perfis de acesso, histórico de versões, auditoria e backup.</li></ul></div></div></details>
+    </article>
+
+    <article class="cartao projeto inverte" id="painel-agencia" data-particula="painel">
+      <div class="midia painel-mock" role="img" aria-label="Ilustração fictícia do Painel da Agência">
+        <div class="pm-topo"><span></span><span></span><span></span><b>Painel da loja · ao vivo</b></div>
+        <div class="pm-kpis"><div><small>Em espera</small><b>4</b></div><div><small>Tempo médio</small><b>11 min</b></div><div class="pm-alerta"><small>Maior espera</small><b>18 min</b></div></div>
+        <div class="pm-barras"><i style="--h:62%"></i><i style="--h:48%"></i><i style="--h:80%"></i><i style="--h:55%"></i><i style="--h:70%"></i><i style="--h:40%"></i><i style="--h:66%"></i><i style="--h:52%"></i></div>
+        <div class="pm-escala"><span>Escala</span><i></i><i class="o"></i><i></i><i></i><i class="o"></i><i></i></div>
+        <p class="pm-nota">Ilustração com dados fictícios</p>
+      </div>
+      <div>
+        <h3>Painel da Agência</h3>
+        <p class="meta">Painel de gestão da loja · 2026</p>
+        <ul>
+          <li>Fila ao vivo, com alerta quando a espera se aproxima do tempo máximo.</li>
+          <li>Tempo médio de atendimento de cada pessoa comparado com a média da loja.</li>
+          <li>Escalas montadas automaticamente, respeitando almoço, horários de pico, feriados e regras da equipe.</li>
+        </ul>
+        <div class="tags"><span>JavaScript</span><span>Apps Script</span><span>Cloudflare Workers</span><span>Login</span></div>
+      </div>
+      <details class="detalhe"><summary>Como foi construído e o valor que agrega</summary><div class="detalhe-grade"><div><h4>Construção</h4><ul><li>Página em JavaScript puro, separada dos dados: os números só chegam do servidor depois do login.</li><li>Servidor no Google Apps Script, depois migrado para Cloudflare Workers.</li><li>Leitura periódica dos dados, com o relógio andando entre uma leitura e outra para mostrar o tempo real de espera.</li><li>Motor de escalas com regras: entrada e almoço, picos sem saída para almoço, feriados, novatos sempre acompanhados e equipes de sábado.</li><li>Edição da escala por arrastar e soltar, sem atrapalhar quem está editando quando chegam dados novos.</li><li>Feito com apoio de IA, com as regras definidas e validadas por mim a partir da rotina da loja.</li></ul></div><div><h4>Valor para a área</h4><ul><li>A gestão age antes de a espera estourar o limite, com alerta visual.</li><li>Feedback mais justo: cada pessoa é comparada com a média da própria loja no mesmo período.</li><li>Escala pronta em minutos, sem montar à mão e sem esquecer regras da equipe.</li><li>Dados da equipe protegidos por login e fora da página pública.</li></ul></div></div></details>
+    </article>
+
+    <article class="cartao projeto" id="smash" data-particula="pixels">
+      <div class="midia"><img src="img/conversor.jpg" alt="Site do projeto Smash com o conversor de texturas" loading="lazy" width="960" height="600"></div>
+      <div>
+        <h3>Smash · Site e conversor</h3>
+        <p class="meta">Projeto pessoal · 2026</p>
+        <ul>
+          <li>Site publicado com um conversor de pacotes de texturas que roda 100% no navegador.</li>
+          <li>Python no navegador (Pyodide): o arquivo do usuário não sai do aparelho.</li>
+          <li>Também funciona no PC e no celular pelo terminal.</li>
+        </ul>
+        <div class="tags"><span>Python</span><span>JavaScript</span><span>Pyodide</span></div>
+        <p style="margin:14px 0 0"><a href="https://caiquelopess.github.io/smash-group/" target="_blank" rel="noopener">Abrir o site →</a></p>
+      </div>
+      <details class="detalhe"><summary>Como foi construído e o valor que agrega</summary><div class="detalhe-grade"><div><h4>Construção</h4><ul><li>Site estático publicado no GitHub Pages.</li><li>Conversor em Python (NumPy e Pillow) executado no navegador com Pyodide, dentro de um Web Worker para a tela não travar.</li><li>Service Worker guarda o Python e o conversor no aparelho: a partir da segunda visita abre rápido.</li><li>O mesmo código roda no PC e no celular (Termux).</li><li>Construído com apoio de IA, com testes e publicação feitos por mim.</li></ul></div><div><h4>Valor para a área</h4><ul><li>Privacidade: o arquivo é processado no aparelho de quem usa, sem upload.</li><li>Funciona em aparelhos simples e com internet fraca depois do primeiro acesso.</li><li>Experiência com publicação, versionamento e suporte a usuários reais.</li></ul></div></div></details>
+    </article>
+
+    <article class="cartao simples" id="big-data" data-particula="dados">
+      <h3>Big Data: remuneração de servidores da Prefeitura de SP</h3>
+      <p class="meta">Projeto acadêmico em equipe · dados de 2020 a 2024</p>
+      <p style="margin:0 0 12px;color:#d9d2cc">Limpeza de grandes planilhas públicas, análise estatística das discrepâncias e painel com gráficos interativos.</p>
+      <div class="tags"><span>Python</span><span>Análise de dados</span><span>Visualização</span></div>
+      <details class="detalhe"><summary>Como foi construído e o valor que agrega</summary><div class="detalhe-grade"><div><h4>Construção</h4><ul><li>Coleta de planilhas públicas de remuneração de 2020 a 2024.</li><li>Limpeza e padronização dos dados em Python para tornar os anos comparáveis.</li><li>Análise estatística para encontrar discrepâncias nas remunerações.</li><li>Painel com gráficos interativos para públicos diferentes, feito em equipe.</li></ul></div><div><h4>Valor para a área</h4><ul><li>Transparência: dados públicos transformados em informação fácil de entender.</li><li>Base para decisões: discrepâncias ficam visíveis sem precisar ler planilhas.</li><li>Prática de trabalho em equipe com dados reais e grandes.</li></ul></div></div></details>
+    </article>
+  </div>
+</section>
+
+<section id="experiencia" style="padding-top:20px">
+  <div class="wrap">
+    <p class="rotulo">Experiência</p>
+    <h2 class="titulo secao-titulo">Onde eu atuo</h2>
+    <div class="cartao simples experiencia">
+      <h3>Atendente II · Logos Serviços</h3>
+      <p class="meta">A serviço da Neoenergia Coelba · Salvador-BA · dez/2025 até hoje</p>
+      <ul>
+        <li>Atendimento presencial com registro e tratamento de solicitações em SAP CCS e CRM.</li>
+        <li>Apoio no monitoramento e na entrega de indicadores de qualidade e auditoria dos serviços gerados na loja.</li>
+        <li>Referência para colegas em dúvidas e solicitações complexas.</li>
+        <li>Por iniciativa própria, resolvo problemas de TI da loja: impressoras, máquinas travadas e compartilhamento de arquivos.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="competencias" style="padding-top:20px">
+  <div class="wrap">
+    <p class="rotulo">Competências</p>
+    <h2 class="titulo secao-titulo">Meu arsenal</h2>
+    <div class="grade">
+      <div class="cartao"><h3>Suporte</h3><p>Atendimento ao cliente, SAP CCS, CRM, suporte técnico N1 e Pacote Office.</p></div>
+      <div class="cartao"><h3>Desenvolvimento</h3><p>Python, JavaScript, Node.js, SQL e Git. Uso IA como apoio: entendo o problema, decido, reviso e testo.</p></div>
+      <div class="cartao"><h3>Infraestrutura</h3><p>Linux, terminal, Cloudflare, deploy e backup.</p></div>
+      <div class="cartao"><h3>Formação</h3><p>Análise e Desenvolvimento de Sistemas, Estácio, 2026. Inglês intermediário técnico.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="contato">
+  <div class="wrap">
+    <p class="rotulo">Contato</p>
+    <h2 class="titulo secao-titulo" style="margin-bottom:12px">Vamos conversar</h2>
+    <p style="color:var(--suave);margin:0 0 26px">Aberto a oportunidades em suporte e desenvolvimento, em Salvador ou remoto.</p>
+    <a class="email" href="mailto:thecaiquelopes@gmail.com">thecaiquelopes@gmail.com</a>
+    <div class="acoes" style="justify-content:center">
+      <a class="btn" href="https://www.linkedin.com/in/caiquelopess/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/caiquelopess" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Caique Lopes</span><span>Salvador, Bahia</span></div></footer>
+<canvas id="particulas" aria-hidden="true"></canvas>
+<script>
+// Partículas que mudam conforme o projeto visível: documentos (Texto Padrão), painel (barras e anéis),
+// blocos de pixel (Smash) e pontos ligados (Big Data). Fora dos projetos, só brasas.
+(function () {
+  var reduz = matchMedia('(prefers-reduced-motion: reduce)').matches, btn = document.getElementById('btn_efeitos'), forcado = false;
+  try { forcado = localStorage.getItem('efeitos') === '1'; } catch (e) {}
+  if (reduz) {
+    btn.hidden = false; btn.setAttribute('aria-pressed', String(forcado));
+    btn.addEventListener('click', function () { try { localStorage.setItem('efeitos', forcado ? '0' : '1'); } catch (e) {} location.reload(); });
+    if (!forcado) return;
+    document.documentElement.classList.add('efeitos');
+  }
+  var cv = document.getElementById('particulas'), cx = cv.getContext('2d');
+  var W, H, dpr = Math.min(window.devicePixelRatio || 1, 2), modo = 'brasas', lista = [];
+  var CORES = { docs: ['#ffe3c2', '#ffb36b', '#ff7a3d'], painel: ['#ff9a1f', '#ff4d1c', '#ffd08a'], pixels: ['#ff4d1c', '#ff9a1f', '#ffd23f', '#c8102e'], dados: ['#ffb36b', '#ff6a3d', '#ffe3c2'], brasas: ['#ff9a1f', '#ff4d1c'] };
+  var QTD = { docs: 26, painel: 22, pixels: 46, dados: 40, brasas: 18 };
+  function tamanho() { W = cv.width = innerWidth * dpr; H = cv.height = innerHeight * dpr; cv.style.width = innerWidth + 'px'; cv.style.height = innerHeight + 'px'; }
+  function nova(m, espalhar) {
+    var c = CORES[m];
+    return { m: m, x: Math.random() * W, y: espalhar ? Math.random() * H : H + 20 * dpr, vx: (Math.random() - .5) * .35 * dpr, vy: -(.25 + Math.random() * .6) * dpr * (m === 'pixels' ? 1.6 : 1),
+      s: (m === 'pixels' ? 3 + Math.random() * 6 : m === 'docs' ? 10 + Math.random() * 9 : m === 'painel' ? 8 + Math.random() * 10 : 1.5 + Math.random() * 2.5) * dpr,
+      r: Math.random() * 6.28, vr: (Math.random() - .5) * .02, cor: c[(Math.random() * c.length) | 0], a: 0, alvo: .35 + Math.random() * .45, h: Math.random() };
+  }
+  function trocar(m) {
+    if (m === modo) return; modo = m;
+    lista.forEach(function (p) { p.alvo = 0; });
+    for (var i = 0; i < QTD[m]; i++) lista.push(nova(m, true));
+  }
+  function desenhar(p) {
+    cx.save(); cx.globalAlpha = p.a; cx.translate(p.x, p.y); cx.rotate(p.r); cx.fillStyle = p.cor; cx.strokeStyle = p.cor;
+    if (p.m === 'docs') { var w = p.s, h = p.s * 1.3; cx.lineWidth = 1 * dpr; cx.strokeRect(-w / 2, -h / 2, w, h); for (var l = 1; l <= 3; l++) cx.fillRect(-w / 2 + 2 * dpr, -h / 2 + l * h / 4.5, w * (l === 3 ? .45 : .7), 1.2 * dpr); }
+    else if (p.m === 'pixels') { cx.shadowColor = p.cor; cx.shadowBlur = 6 * dpr; cx.fillRect(-p.s / 2, -p.s / 2, p.s, p.s); }
+    else if (p.m === 'painel') { if (p.h > .5) { cx.lineWidth = 1.4 * dpr; cx.beginPath(); cx.arc(0, 0, p.s / 2, 0, 6.28 * (.35 + p.h * .5)); cx.stroke(); } else { for (var b = 0; b < 3; b++) cx.fillRect(-p.s / 2 + b * p.s / 3, p.s / 2 - p.s * (.35 + ((b * 37 + p.s) % 10) / 16), p.s / 4, p.s * (.35 + ((b * 37 + p.s) % 10) / 16)); } }
+    else { cx.shadowColor = p.cor; cx.shadowBlur = 8 * dpr; cx.beginPath(); cx.arc(0, 0, p.s, 0, 6.28); cx.fill(); }
+    cx.restore();
+  }
+  function quadro() {
+    cx.clearRect(0, 0, W, H);
+    if (modo === 'dados') { cx.lineWidth = .6 * dpr; var pts = lista.filter(function (p) { return p.m === 'dados' && p.a > .05; });
+      for (var i = 0; i < pts.length; i++) for (var j = i + 1; j < pts.length; j++) { var dx = pts[i].x - pts[j].x, dy = pts[i].y - pts[j].y, d = dx * dx + dy * dy, lim = 150 * dpr; if (d < lim * lim) { cx.globalAlpha = (1 - Math.sqrt(d) / lim) * .35 * Math.min(pts[i].a, pts[j].a) * 2; cx.strokeStyle = '#ff7a3d'; cx.beginPath(); cx.moveTo(pts[i].x, pts[i].y); cx.lineTo(pts[j].x, pts[j].y); cx.stroke(); } } cx.globalAlpha = 1; }
+    for (var k = lista.length - 1; k >= 0; k--) { var p = lista[k];
+      p.a += (p.alvo - p.a) * .03; p.x += p.vx; p.y += p.m === 'dados' ? p.vy * .25 : p.vy; p.r += p.vr;
+      if (p.alvo === 0 && p.a < .01) { lista.splice(k, 1); continue; }
+      if (p.y < -30 * dpr || p.x < -30 * dpr || p.x > W + 30 * dpr) { if (p.m === modo) { var n = nova(modo, false); n.a = 0; lista[k] = n; } else lista.splice(k, 1); continue; }
+      desenhar(p); }
+    requestAnimationFrame(quadro);
+  }
+  tamanho(); addEventListener('resize', tamanho);
+  for (var i = 0; i < QTD.brasas; i++) lista.push(nova('brasas', true));
+  var vistos = new Map();
+  var obs = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { vistos.set(e.target, e.intersectionRatio); });
+    var melhor = null, r = 0; vistos.forEach(function (v, el) { if (v > r) { r = v; melhor = el; } });
+    trocar(melhor && r > .25 ? melhor.getAttribute('data-particula') : 'brasas');
+  }, { threshold: [0, .25, .5, .75, 1] });
+  document.querySelectorAll('[data-particula]').forEach(function (el) { obs.observe(el); });
+  requestAnimationFrame(quadro);
+})();
+</script>
+</body>
+</html>
